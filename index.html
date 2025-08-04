@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Artehhsiya</title>
+<style>
+  :root {
+    --text: #ebf8fa;
+    --background: #030c0c;
+    --primary: #32afb8;
+    --secondary: #2d2178;
+    --accent: #602994;
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+  html, body {
+    margin: 0;
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Full background gradient container */
+  .background-gradient {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: 0;
+    background:
+      radial-gradient(circle at 20% 30%, #602994, transparent 40%),
+      radial-gradient(circle at 80% 60%, #32afb8, transparent 50%),
+      radial-gradient(circle at 50% 80%, #2d2178, transparent 45%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    filter: blur(120px);
+    opacity: 0.6;
+  }
+
+  .container {
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px 30px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 32px 0 rgba(50, 50, 93, 0.25);
+    z-index: 1;
+    text-align: center;
+  }
+
+  h1 {
+    font-weight: 600;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    color: var(--text);
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 0 15px;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--accent);
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+
+  .btn:hover {
+    background: var(--primary);
+  }
+
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 2rem;
+    }
+    p {
+      font-size: 1rem;
+    }
+    .btn {
+      margin: 10px 0;
+      width: 100%;
+      padding: 15px 0;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="background-gradient"></div>
+
+  <div class="container">
+    <h1>Welcome to Artehhsiya!</h1>
+    <p>Your vision? your weirdest hyperfixation? we’ll make it ✨art.✨.</p>
+    <a href="register.html" class="btn">Register</a>
+    <a href="login.html" class="btn">Login</a>
+  </div>
+</body>
+</html>
